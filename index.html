@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>24.7姚思羽</title>
+    <style>
+        *{
+            margin: 0 auto;
+            list-style: none;
+            text-decoration: none;
+            font-size: 20px;
+            color: black;
+        }
+        .yijihezi{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 700px;
+            height: 200px;  
+            margin-top: 100px;
+        }
+        .yijiliebiao{
+            display: flex; 
+            flex-direction: column;
+        }
+        .yijiliebiao>li{
+           background-color: #fffae1;
+           width: 90px;
+           height: 40px;
+           display: flex;
+           justify-content: center;
+           border-radius: 5px;
+           align-items: center;
+           margin:10px;
+           position: relative;
+           box-shadow: 5px 5px 5px rgb(201, 141, 154);
+           border: 2px solid #d4717b;
+           font-family: "Microsoft YaHei", "微软雅黑";
+
+        }
+         /* 一级列表下所有的li标签  子集*/
+        .erjihezi{
+            position: absolute;
+            top: 0;
+            width: 150px;
+            background-color: #ffe1e4;
+            display: none;
+            /* display: none;隐藏二级盒子 */
+            margin-left: 20px;
+            left: 100%
+        } 
+        .erjiliebiao{
+            padding: 0px;
+        }
+        .erjiliebiao li{
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            font-family: "Microsoft YaHei", "微软雅黑";
+            margin: 12px;
+            /* 四周都是12，但是生效的只有上下 */
+        }
+        .yijiliebiao>li:hover>.erjihezi{
+            display: block;
+        }
+        /* 触发器：指令>触发对象{ */
+            /* 要改变的属性 */
+        /* } */
+
+    </style>
+</head>
+<body>
+    <div class="yijihezi">
+        <ul class="yijiliebiao">
+            <li><a href="#">奶油</a>
+            <div class="erjihezi">
+                    <ul class="erjiliebiao">
+                        <li><a href="#">提拉米苏</a></li>
+                        <li><a href="#">奶油泡芙</a></li>
+                        <li><a href="#">雪崩蛋糕</a></li>
+                    </ul>
+                </div>
+            </li>
+            <li>
+                <a href="#">果茶</a>
+                <div class="erjihezi">
+                    <ul class="erjiliebiao">
+                        <li><a href="#">草莓气泡茶</a></li>
+                        <li><a href="#">芒果冰沙</a></li>
+                        <li><a href="#">荔枝果茶</a></li>
+                    </ul>
+                </div>
+            </li>
+            <li><a href="#">酥点</a>
+            <div class="erjihezi">
+                    <ul class="erjiliebiao">
+                        <li><a href="#">蝴蝶酥</a></li>
+                        <li><a href="#">凤梨酥</a></li>
+                        <li><a href="#">蛋黄酥</a></li>
+                    </ul>
+                </div>
+            <li><a href="#">糯食</a>
+            <div class="erjihezi">
+                    <ul class="erjiliebiao">
+                        <li><a href="#">芋泥麻薯</a></li>
+                        <li><a href="#">红豆糯米糍 </a></li>
+                        <li><a href="#">紫薯大福</a></li>
+                    </ul>
+                </div>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>
